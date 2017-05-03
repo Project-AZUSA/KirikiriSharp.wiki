@@ -1,4 +1,4 @@
-* [krkrz](https://github.com/krkrz/krkrz) 万恶之源。
+* [krkrz](https://github.com/krkrz/krkrz) 万恶之源（的最新版本）。
 * [habakiri(kirikirij)](https://github.com/habakiri/habakiri) 曾经的kirikirij，java版本的kirikiri执行引擎。
 * [krkr-cs](https://github.com/fantasydr/krkr-cs) 最早的由kirikirij经Sharpen转化来的C#版tjs2。本项目原本基于此工程，后来切换到更新的KirikiriSharp。
 * [KirikiriSharp(planetarian)](https://github.com/planetarian/KirikiriSharp) 一开始很不幸名字撞车了……索性就基于此工程继续了……
